@@ -16,7 +16,7 @@
     "discord-html-transcripts": "^3.3.0",
     "discord-hybrid-sharding": "^2.2.6",
     "discord.js": "^14.27.0",
-    "i18next": "^25.10.10",
+    "i18next": "^27.2.9",
     "i18next-fs-backend": "^2.6.6",
     "mongoose": "^8.24.1",
     "ms": "^2.1.3",
